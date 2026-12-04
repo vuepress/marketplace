@@ -1,6 +1,27 @@
 [
   {
     "header": {
+      "/": "AI Assistant",
+      "/zh/": "AI 助手"
+    },
+    "items": [
+      {
+        "name": "plugin-chat",
+        "icon": "robot",
+        "desc": {
+          "/": "Advanced AI chat plugin: streaming answers with page-aware context, build-time site knowledge retrieval, FAQ rules, multimodal input and theme integration",
+          "/zh/": "高级人工智能聊天插件：感知页面上下文的流式问答、构建期站内知识检索、FAQ 规则、多模态输入与主题无缝集成"
+        },
+        "source": "techjiang/vuepress-plugin-chat",
+        "url": {
+          "/": "github.com/techjiang/vuepress-plugin-chat",
+          "/zh/": "github.com/techjiang/vuepress-plugin-chat"
+        }
+      }
+    ]
+  },
+  {
+    "header": {
       "/": "Image preview",
       "/zh/": "图片预览"
     },
@@ -48,7 +69,6 @@
       }
     ]
   },
-
   {
     "header": {
       "/": "Comment",
