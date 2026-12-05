@@ -181,6 +181,20 @@
           "/": "github.com/dingshaohua-cn/vuepress-plugin-anchor-right/blob/main/README-en.md",
           "/zh/": "github.com/dingshaohua-cn/vuepress-plugin-anchor-right"
         }
+      },
+      {
+        "name": "vuepress-plugin-ogimage",
+        "icon": "image",
+        "tag": "latest",
+        "desc": {
+          "/": "Generate OG share card images (1200x630) for every page with satori + resvg, no headless browser required, with built-in caching and style presets",
+          "/zh/": "为每个页面生成 OG 分享卡片图（1200x630），基于 satori + resvg 无需无头浏览器，内置增量缓存与样式预设"
+        },
+        "source": "techjiang/vuepress-plugin-ogimage",
+        "url": {
+          "/": "github.com/techjiang/vuepress-plugin-ogimage",
+          "/zh/": "github.com/techjiang/vuepress-plugin-ogimage"
+        }
       }
     ]
   },
