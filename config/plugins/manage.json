@@ -130,6 +130,17 @@
         },
         "source": "azat-io/vuepress-plugin-open-graph",
         "url": "github.com/azat-io/vuepress-plugin-open-graph"
+      },
+      {
+        "name": "@techjiang/vuepress-plugin-jsonld",
+        "icon": "wrench",
+        "tag": "latest",
+        "desc": {
+          "/": "Injecting schema.org JSON-LD structured data into page head at build time (SSR first-screen output): TechArticle, WebSite, Organization, BreadcrumbList and FAQPage. (npm: @techjiang/vuepress-plugin-jsonld)",
+          "/zh/": "构建时向每个页面的 head 注入 schema.org JSON-LD 结构化数据（SSR 首屏输出）：TechArticle、WebSite、Organization、BreadcrumbList、FAQPage。"
+        },
+        "source": "techjiang/vuepress-plugin-jsonld",
+        "url": "https://github.com/techjiang/vuepress-plugin-jsonld"
       }
     ]
   },
