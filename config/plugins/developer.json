@@ -33,6 +33,20 @@
           "/": "ecosystem.vuejs.press/plugins/development/sass-palette/",
           "/zh/": "ecosystem.vuejs.press/plugins/development/sass-palette/"
         }
+      },
+      {
+        "name": "vuepress-plugin-knowledgebase",
+        "icon": "database",
+        "tag": "latest",
+        "desc": {
+          "/": "Build-time Markdown chunker that exports structured JSON/JSONL for RAG knowledge bases",
+          "/zh/": "构建期 Markdown 切片插件，导出面向 RAG 知识库的结构化 JSON / JSONL"
+        },
+        "source": "techjiang/vuepress-plugin-knowledgebase",
+        "url": {
+          "/": "github.com/techjiang/vuepress-plugin-knowledgebase",
+          "/zh/": "github.com/techjiang/vuepress-plugin-knowledgebase"
+        }
       }
     ]
   },
