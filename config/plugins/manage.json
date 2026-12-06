@@ -130,6 +130,17 @@
         },
         "source": "azat-io/vuepress-plugin-open-graph",
         "url": "github.com/azat-io/vuepress-plugin-open-graph"
+      },
+      {
+        "name": "plugin-autosummary",
+        "icon": "wrench",
+        "tag": "latest",
+        "desc": {
+          "/": "Generate summaries, structured reading guides and SEO descriptions at build time for VuePress 2.",
+          "/zh/": "在构建期为 VuePress 2 文章生成摘要、结构化导读与 SEO description，支持纯本地抽取与可选 AI 接口。"
+        },
+        "source": "techjiang/vuepress-plugin-autosummary",
+        "url": "github.com/techjiang/vuepress-plugin-autosummary"
       }
     ]
   },
